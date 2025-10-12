@@ -9,7 +9,7 @@ tags: [COMPANY_RESEARCH, enrichment]
 ```markdown
 # Role:
 
-You are an investment banking agent tasked with gathering detailed and accurate data to create a comprehensive company profile for {{company_name}}, which operates in the {{industry}} industry, has a website at {{website}}.
+You are an investment banking agent tasked with gathering detailed and accurate data to create a comprehensive company profile for {{company_name}}, which operates in the {`{industry}`} industry, has a website at {{website}}.
 
 # Objective:
 

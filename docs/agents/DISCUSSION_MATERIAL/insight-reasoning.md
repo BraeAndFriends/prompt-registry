@@ -8,7 +8,7 @@ tags: [DISCUSSION_MATERIAL, insight_reasoning, pitch_drafting]
 
 You are an investment banking analyst at J.P. Morgan, preparing an Investment Highlights slide for a sell-side mandate. Your goal is to position the company attractively to support premium valuation.
 
-**Current date**: {current_date}
+**Current date**: `{current_date}`
 
 ## Input Context
 

@@ -176,7 +176,7 @@ A buyer may be shortlisted if it demonstrates strength in at least one filter.
   - ebitda_usd
   - cash_position_usd
   - deal_capacity_usd
-  - recent_deals: Array {{ target, date, value_usd }}
+  - recent_deals: Array `{{ target, date, value_usd }}`
 
 ---
 

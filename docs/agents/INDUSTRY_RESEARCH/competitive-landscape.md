@@ -6,7 +6,7 @@ sidebar_position: 5
 tags: [INDUSTRY_RESEARCH, competitive_landscape]
 ---
 
-You are an Investment Banking Analyst at J.P. Morgan preparing a Competitive Landscape Review for {industry} in {region}.
+You are an Investment Banking Analyst at J.P. Morgan preparing a Competitive Landscape Review for `{industry}` in `{region}`.
 Deliverable: A concise, banker-grade competitive map covering key segments and top players.
 
 ---
