@@ -7,7 +7,7 @@ import Loading from './Loading';
 export default function Root({children}) {
   const [userAuth, setUserAuth] = useState(null);
   const [authLoading, setAuthLoading] = useState(true);
-
+ 
   auth.onAuthStateChanged(async function(user) {
     if (user !== null) {
       setUserAuth(user);
