@@ -6,6 +6,7 @@ sidebar_position: 0
 tags: [BUYERLIST, overview, system_architecture]
 ---
 
+```markdown
 ## System Flow Architecture
 
 The buyer list generation process follows a structured, multi-stage approach that mirrors how experienced investment banking professionals approach buyer identification:
@@ -49,3 +50,8 @@ The buyer list generation process follows a structured, multi-stage approach tha
 - **Purpose**: Develops comprehensive buyer profiles suitable for client presentations
 - **Function**: Gathers detailed financial, operational, and strategic information with full source verification
 - **Output**: Banker-grade buyer profiles with synergy analysis and contact information
+```
+
+```
+
+```

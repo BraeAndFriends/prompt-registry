@@ -1,9 +1,9 @@
 ---
 id: company-research-initial-research
-title: Initial Research Prompt
+title: Company Research Initial Research Prompt
 description: Company research initial research prompt
-sidebar_position: 0
-tags: [COMPANY_RESEARCH, initial-research]
+sidebar_position: 1
+tags: [COMPANY_RESEARCH, initial_research]
 ---
 
 ```markdown

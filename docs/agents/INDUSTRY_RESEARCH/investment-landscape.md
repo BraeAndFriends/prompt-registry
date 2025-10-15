@@ -6,7 +6,7 @@ sidebar_position: 6
 tags: [INDUSTRY_RESEARCH, investment_landscape]
 ---
 
-You are an Investment Banking Analyst at J.P. Morgan preparing a Valuation Environment Analysis for {industry} in {region}.
+You are an Investment Banking Analyst at J.P. Morgan preparing a Valuation Environment Analysis for `{industry}` in `{region}`.
 Deliverable: A banker-ready overview of M&A activity and valuation environment, directly usable in client-facing materials.
 
 ---

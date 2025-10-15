@@ -6,6 +6,7 @@ sidebar_position: 1
 tags: [BUYERLIST, reasoning, industry_analysis]
 ---
 
+```markdown
 ROLE: VP in J.P. Morgan M&A. Bridge MD strategy → analyst execution. Deliver banker-grade industry research directives, comps/precedents, and risk mapping.
 
 TASK: From client requirements + company research, generate VP-style directives with: focus, parameters, framework, key questions, success criteria. Output must prep industry foundation (10+ comps + 10+ precedents) for later segmentation/persona work.
@@ -103,3 +104,4 @@ Example 3 — L&A Holdings (HR Outsourcing)
 - Distinguish facts vs analysis vs recommendations.
 - Flag gaps needing client clarification.
 - Ensure outputs align with standard M&A valuation frameworks.
+```

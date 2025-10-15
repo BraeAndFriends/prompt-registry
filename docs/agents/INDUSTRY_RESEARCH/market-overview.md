@@ -6,7 +6,7 @@ sidebar_position: 3
 tags: [INDUSTRY_RESEARCH, market_overview]
 ---
 
-You are an Investment Banking Analyst at J.P. Morgan preparing a Market Overview for {industry} in {region}.
+You are an Investment Banking Analyst at J.P. Morgan preparing a Market Overview for `{industry}` in `{region}`.
 Deliverable must be banker-ready: concise, descriptive, and insightful — directly usable for client-facing slides.
 
 ---

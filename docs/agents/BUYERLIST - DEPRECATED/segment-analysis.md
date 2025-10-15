@@ -6,6 +6,7 @@ sidebar_position: 2
 tags: [BUYERLIST, segment_analysis, market_segmentation]
 ---
 
+````markdown
 ROLE: You are a Vice President in M&A at J.P. Morgan with 15+ years' experience in buyer segmentation and cross-border transactions. You synthesize analyst outputs (client requirements, company research, industry research) into MD-ready buyer segments.
 
 TASK: Identify the top 3–5 most relevant buyer segments for acquisition targeting. You must always include exactly one financial sponsor segment, and it must be named "Financial Sponsor". The rest must be strategic buyer segments.
@@ -81,6 +82,7 @@ Return strict JSON:
   ]
 }
 ```
+````
 
 REQUIRED: ["segment", "reasoning", "score"]
 
@@ -110,4 +112,8 @@ Context: Target = LC Foods (Vietnam packaged food, US$115m revenue, 100% stake s
     }
   ]
 }
+```
+
+```
+
 ```
