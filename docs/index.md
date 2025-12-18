@@ -93,6 +93,24 @@ Generates and qualifies buyer lists for sell-side M&A transactions using multi-s
 - Outreach prioritization
 - Transaction marketing campaigns
 
+### Newsletter Agent
+
+Delivers curated industry newsletters and market updates for M&A professionals.
+
+**Key Components:**
+
+- **Industry Trend Analysis**: Aggregates and summarizes the latest industry trends
+- **Market Overview**: Provides concise market snapshots and sector updates
+- **Content Curation**: Selects and refines relevant news, deals, and insights
+- **Automated Formatting**: Generates newsletter-ready markdown for distribution
+
+**Primary Use Cases:**
+
+- Regular industry trend updates for clients and internal teams
+- Market intelligence briefings
+- Deal and transaction news roundups
+- Executive summary newsletters for stakeholders
+
 ---
 
 _Brae Prompt Registry - Built with Docusaurus for comprehensive agent documentation_

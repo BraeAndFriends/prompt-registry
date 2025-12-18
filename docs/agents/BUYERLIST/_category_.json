@@ -1,9 +1,9 @@
 {
-  "position": 4,
+  "position": 2,
   "label": "Buyer List Agent",
   "link": {
     "type": "generated-index",
     "title": "Buyer List Agent",
-    "description": "Agent responsible for identifying and managing buyer lists"
+    "description": "Agent responsible for generating and managing buyer lists"
   }
 }

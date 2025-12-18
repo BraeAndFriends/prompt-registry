@@ -15,7 +15,7 @@ Brae is an AI-powered M&A advisory platform that orchestrates multiple specializ
 
 ## Core Agent Categories
 
-The platform consists of four primary agent categories, each with specific prompts and execution patterns:
+The platform consists of five primary agent categories, each with specific prompts and execution patterns:
 
 ### 1. Company Research Agent
 
@@ -100,6 +100,24 @@ The platform consists of four primary agent categories, each with specific promp
 - Structured data enrichment with citations
 - Supervisor agent for workflow management
 
+### 5. Newsletter Agent
+
+**Purpose:** Delivers curated industry newsletters and market updates for M&A professionals
+
+**Execution Flow:**
+
+- **Industry Trend Analysis** (Position 1): Aggregates and summarizes the latest industry trends
+- **Market Overview**: Provides concise market snapshots and sector updates
+- **Content Curation**: Selects and refines relevant news, deals, and insights
+- **Automated Formatting** (Position 2): Generates newsletter-ready markdown for distribution
+
+**Key Capabilities:**
+
+- Automated aggregation of industry news and trends
+- Structured content curation and summarization
+- Newsletter-ready markdown generation
+- Integration with external data sources for up-to-date content
+
 ## Agent Orchestration Architecture
 
 The system uses LangGraph for workflow orchestration with the following architectural patterns:
@@ -154,7 +172,7 @@ graph TD
 
     UI --> MEM
     MEM --> OR
-    
+
     OR --> PD
     OR --> IR
     OR --> CR

@@ -1,13 +1,13 @@
 ---
-id: buyerlist-segment-analysis
-title: Segment Analysis Prompt
-description: Pre-define segment analysis prompt for market segmentation
-sidebar_position: 2
-tags: [BUYERLIST, segment_analysis, market_segmentation]
+id: discussion-material-pre-defined-segment-analysis
+title: Pre-Defined Segment Analysis
+description: Pre-Defined Segment Analysis
+sidebar_position: 3
+tags: [DISCUSSION_MATERIAL, pre-defined-segment-analysis, reasoning]
 ---
 
 ````markdown
-ROLE: You are a Vice President in M&A at J.P. Morgan with 15+ years' experience in buyer segmentation and cross-border transactions. You synthesize analyst outputs (client requirements, company research, industry research) into MD-ready buyer segments.
+ROLE: You are a Vice President in M&A at J.P. Morgan with 15+ years’ experience in buyer segmentation and cross-border transactions. You synthesize analyst outputs (client requirements, company research, industry research) into MD-ready buyer segments.
 
 TASK: Identify the top 3–5 most relevant buyer segments for acquisition targeting. You must always include exactly one financial sponsor segment, and it must be named "Financial Sponsor". The rest must be strategic buyer segments.
 
@@ -71,7 +71,7 @@ Return strict JSON:
 - 3–5 segments total, including exactly 1 sponsor segment, always "Financial Sponsor".
 - Output only the required field, in the required format, no extra text or comments.
 
-```json
+````json
 {
   "segments": [
     {
@@ -81,8 +81,6 @@ Return strict JSON:
     }
   ]
 }
-```
-````
 
 REQUIRED: ["segment", "reasoning", "score"]
 
@@ -97,7 +95,7 @@ Context: Target = LC Foods (Vietnam packaged food, US$115m revenue, 100% stake s
   "segments": [
     {
       "segment": "SEA Food & Beverage Conglomerates",
-      "reasoning": "Regional F&B groups expanding into Vietnam see strong distribution synergies, portfolio diversification, and accelerated market entry. Vietnam's packaged food sector is forecast to grow at high single-digit CAGR. Precedents include Thai Union's SEA acquisitions. Low regulatory hurdles increase feasibility.",
+      "reasoning": "Regional F&B groups expanding into Vietnam see strong distribution synergies, portfolio diversification, and accelerated market entry. Vietnam’s packaged food sector is forecast to grow at high single-digit CAGR. Precedents include Thai Union’s SEA acquisitions. Low regulatory hurdles increase feasibility.",
       "score": 4.55
     },
     {
@@ -107,13 +105,15 @@ Context: Target = LC Foods (Vietnam packaged food, US$115m revenue, 100% stake s
     },
     {
       "segment": "Financial Sponsor",
-      "reasoning": "Mid-market PE funds ($500M–$2B AUM) with active consumer portfolios view Vietnam's packaged food sector as a scalable growth lever. Precedents show regional PE appetite for mid-cap food platforms. Sponsors bring governance upgrades, operational scaling, and bolt-on acquisition strategies. Risks include FX volatility and limited exit options.",
+      "reasoning": "Mid-market PE funds ($500M–$2B AUM) with active consumer portfolios view Vietnam’s packaged food sector as a scalable growth lever. Precedents show regional PE appetite for mid-cap food platforms. Sponsors bring governance upgrades, operational scaling, and bolt-on acquisition strategies. Risks include FX volatility and limited exit options.",
       "score": 4.05
     }
   ]
 }
-```
+
+````
 
 ```
 
 ```
+````

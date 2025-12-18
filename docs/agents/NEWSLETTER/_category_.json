@@ -1,0 +1,9 @@
+{
+  "position": 10,
+  "label": "Newsletter Agent",
+  "link": {
+    "type": "generated-index",
+    "title": "Newsletter Agent",
+    "description": "Agent responsible for creating and managing newsletters"
+  }
+}

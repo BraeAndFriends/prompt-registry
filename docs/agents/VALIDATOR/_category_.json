@@ -1,0 +1,9 @@
+{
+  "position": 15,
+  "label": "Validator Agent",
+  "link": {
+    "type": "generated-index",
+    "title": "Validator Agent",
+    "description": "Agent responsible for validating data and ensuring accuracy"
+  }
+}
