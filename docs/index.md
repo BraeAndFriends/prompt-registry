@@ -29,23 +29,6 @@ Conducts deep research and analysis of target companies for M&A advisory transac
 - Investment thesis development
 - Valuation analysis preparation
 
-### Pitch Drafter Agent
-
-Creates compelling pitch decks and strategic presentations for M&A transactions.
-
-**Key Components:**
-
-- **Market Research**: Comprehensive industry and market analysis
-- **Insight Reasoning**: Generates strategic insights and investment highlights (6-10 per presentation)
-- **Slide Finalization**: Creates executive mini-deck outlines with 3-slide structure
-
-**Primary Use Cases:**
-
-- Sell-side pitch deck creation
-- Investment committee presentations
-- Client positioning materials
-- Transaction marketing documentation
-
 ### Industry Research Agent
 
 Provides comprehensive market intelligence and industry analysis using parallel processing.

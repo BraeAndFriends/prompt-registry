@@ -1,9 +1,0 @@
-{
-  "position": 10,
-  "label": "Orchestrator Agent",
-  "link": {
-    "type": "generated-index",
-    "title": "Orchestrator Agent",
-    "description": "Agent responsible for coordinating and managing other agents"
-  }
-}
